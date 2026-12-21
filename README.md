@@ -1,3 +1,5 @@
+> Original project by doronz88, preserved by Hamedo Dev. Source: https://github.com/doronz88/pymobiledevice3
+
 # PyMobileDevice3
 
 <!-- markdownlint-disable MD013 -->
